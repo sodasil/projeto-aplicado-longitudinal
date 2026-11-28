@@ -80,7 +80,7 @@ Inspecione a figura `segmentation_comparison.jpg` junto à tabela por imagem. Em
 - `segmented_components.csv`: descritores dos componentes.
 - `masks/`: máscaras binárias das duas configurações.
 - `segmentation_comparison.jpg`: figura comparativa com a entrada e as detecções candidatas.
-- `measurement_summary.md` e `object_measurements.csv`: saídas complementares do script de anotação manual, quando executado.
+- `measurement_summary.md` e `object_measurements.csv`: medidas das anotações manuais em `data/object_annotations.csv`; as caixas ainda precisam de revisão independente.
 - `data/pilot_annotations.csv`: referência piloto de duas imagens; a equipe deve revisar essa anotação antes de considerá-la validada.
 
-Na próxima execução, complete e revise as caixas de referência; avalie separadamente segmentação (precisão/recall de caixas) e descritores de classe. O conjunto atual é pequeno e heterogêneo; uma divisão treino/teste por imagem só deve ser feita quando houver dados suficientes e as origens relacionadas estiverem identificadas. Nenhum classificador é treinado neste experimento.
+Na próxima etapa, revise independentemente as caixas de referência completas e avalie separadamente segmentação (precisão/recall de caixas) e descritores de classe. O conjunto atual é pequeno e heterogêneo; uma divisão treino/teste por imagem só deve ser feita quando houver dados suficientes e as origens relacionadas estiverem identificadas. Nenhum classificador é treinado neste experimento.

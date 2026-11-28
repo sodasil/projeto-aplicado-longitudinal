@@ -92,9 +92,10 @@ Para registrar essa conferência, o arquivo
 [`data/image_inventory.csv`](../data/image_inventory.csv) lista cada imagem,
 dimensões e campos para fonte, URL original, autoria/crédito, licença,
 modificações, condições de captura e estado da verificação. No estado atual,
-as dimensões foram medidas, mas todas as origens individuais permanecem
-pendentes. Os nomes de arquivo, pastas e rótulos sugeridos não comprovam a
-origem, a classe nem o direito de redistribuição.
+o inventário foi preenchido, mas as fontes declaradas ainda precisam ser
+conferidas contra cada arquivo original e a licença aplicável à cópia. Os nomes
+de arquivo, pastas e rótulos sugeridos não comprovam a origem, a classe nem o
+direito de redistribuição.
 
 Antes da entrega, para cada arquivo, o grupo deve:
 
@@ -275,10 +276,10 @@ execução da análise gera uma tabela por objeto
 e, portanto, sua área não equivale à área da silhueta. As medidas em pixels
 também dependem da resolução, distância e enquadramento da imagem.
 
-**Estado:** o script de medidas manuais está pronto, mas ainda não existe
-anotação revisada de todos os objetos nas 15 imagens. A tabela de tamanho por
-objeto está, portanto, pendente; a medição não permite ainda concluir se há
-resolução geométrica suficiente nem se as classes são separáveis.
+**Estado:** há anotações manuais de objetos e cenas vazias nas 15 imagens em
+`data/object_annotations.csv`, com tabela e resumo em `results/`. A revisão
+independente das caixas ainda está pendente; a medição não permite concluir se
+há resolução geométrica suficiente nem se as classes são separáveis.
 
 ### Pergunta experimental
 
@@ -320,8 +321,9 @@ Essas contagens e frações descrevem a saída das máscaras, não medem acurác
 ruído e nuvens também são componentes, e um objeto pode se fragmentar em mais
 de um. O alto primeiro plano mediano de Otsu sugere forte confusão entre fundo
 e objeto nesse conjunto. Já o limiar adaptativo apresenta fragmentação em
-cenas com nuvens. Nenhuma configuração pode ser declarada melhor pela média
-sem referência completa.
+cenas com nuvens. As anotações completas estão disponíveis, mas aguardam
+revisão independente; nenhuma configuração pode ser declarada melhor sem uma
+referência validada.
 
 Foi feita uma avaliação piloto de caixas em duas imagens, indicada em
 [`data/pilot_annotations.csv`](../data/pilot_annotations.csv). A caixa de ave
@@ -347,15 +349,15 @@ classificação nem separabilidade entre as classes.
 ### Referência, limites e protocolo
 
 O arquivo piloto serve para testar o cálculo da métrica e não substitui a
-anotação completa solicitada pelo feedback. As caixas devem ser verificadas
-por outro integrante; a classificação no CSV é `bird`/`drone`, mas as métricas
-atuais avaliam apenas localização (pareamento IoU), ignorando a classe.
-`data/object_annotations.csv` ainda não foi gerado. Os parâmetros de
-limiarização não foram treinados: foram fixados antes da comparação. As 15
-imagens foram todas usadas na exploração dos parâmetros; não há conjunto
-reservado de teste, e a avaliação piloto não constitui divisão treino/teste.
-Também não se sabe quais imagens compartilham origem/cena. Assim, os resultados
-são exploratórios e não devem ser interpretados como teste independente.
+anotação completa solicitada pelo feedback. As caixas de
+`data/object_annotations.csv` devem ser verificadas por outro integrante; a
+classificação no CSV é `bird`/`drone`, mas as métricas atuais avaliam apenas
+localização (pareamento IoU), ignorando a classe. Os parâmetros de limiarização
+não foram treinados: foram fixados antes da comparação. As 15 imagens foram
+todas usadas na exploração dos parâmetros; não há conjunto reservado de teste,
+e a avaliação piloto não constitui divisão treino/teste. Também não se sabe
+quais imagens compartilham origem/cena. Assim, os resultados são exploratórios
+e não devem ser interpretados como teste independente.
 
 Principais limitações: o pipeline usa intensidade de cinza e supõe objetos mais
 escuros que o entorno; nuvens, sombras e gradientes quebram essa suposição; a

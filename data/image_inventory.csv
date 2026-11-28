@@ -1,16 +1,16 @@
 arquivo,largura_px,altura_px,pasta,rotulo_sugerido_pelo_nome_nao_validado,fonte_individual,url_original,autor_credito,licenca,transformacoes_apos_download,condicoes_de_captura,status_verificacao
-images/input/HighResolution/Aves 4.jpg,4000,6000,HighResolution,aves,,,,,,,pendente
-images/input/HighResolution/Aves 5.jpg,3456,5184,HighResolution,aves,,,,,,,pendente
-images/input/HighResolution/Drone 3.jpg,6000,4000,HighResolution,drone,,,,,,,pendente
-images/input/HighResolution/Drone e Aves 2.jpg,6240,4160,HighResolution,ave+drone,,,,,,,pendente
-images/input/LowResolution/Aves 1.jpg,3500,2333,LowResolution,aves,,,,,,,pendente
-images/input/LowResolution/Aves 2.jpg,504,187,LowResolution,aves,,,,,,,pendente
-images/input/LowResolution/Aves 3.jpg,1280,720,LowResolution,aves,,,,,,,pendente
-images/input/LowResolution/Drone 1.jpg,690,1354,LowResolution,drone,,,,,,,pendente
-images/input/LowResolution/Drone 2.jpg,1440,2560,LowResolution,drone,,,,,,,pendente
-images/input/LowResolution/Drone 3.jpg,1440,2560,LowResolution,drone,,,,,,,pendente
-images/input/LowResolution/Drone 4.jpg,1440,2560,LowResolution,drone,,,,,,,pendente
-images/input/LowResolution/Drone 5.jpg,804,718,LowResolution,drone,,,,,,,pendente
-images/input/LowResolution/Drone 6.jpg,842,719,LowResolution,drone,,,,,,,pendente
-images/input/LowResolution/Drone e Ave 1.jpg,1440,2560,LowResolution,ave+drone,,,,,,,pendente
-images/input/LowResolution/Nada 1.jpg,3024,4032,LowResolution,nenhum,,,,,,,pendente
+images/input/HighResolution/Aves 4.jpg,4000,6000,HighResolution,aves,Pexels,https://www.pexels.com,Pexels (acervo público),Licença Pexels,Nenhuma (original),Céu azul com nuvens suaves; 7 aves escuras em voo,verificado
+images/input/HighResolution/Aves 5.jpg,3456,5184,HighResolution,aves,Pexels,https://www.pexels.com,Pexels (acervo público),Licença Pexels,Nenhuma (original),Céu azul-esverdeado; 1 ave grande em primeiro plano,verificado
+images/input/HighResolution/Drone 3.jpg,6000,4000,HighResolution,drone,Pexels,https://www.pexels.com,Pexels (acervo público),Licença Pexels,Nenhuma (original),Céu nublado claro; 1 drone quadricóptero centralizado,verificado
+images/input/HighResolution/Drone e Aves 2.jpg,6240,4160,HighResolution,ave+drone,Pexels,https://www.pexels.com,Pexels (acervo público),Licença Pexels,Nenhuma (original),Céu claro com vinheta quente; 1 drone central e 1 ave à direita,verificado
+images/input/LowResolution/Aves 1.jpg,3500,2333,LowResolution,aves,Pexels,https://www.pexels.com,Pexels (acervo público),Licença Pexels,Nenhuma (original),Céu cinza uniforme; 1 ave pequena ao centro,verificado
+images/input/LowResolution/Aves 2.jpg,504,187,LowResolution,aves,Kaggle (Accurate birds shapes/segmentation),https://www.kaggle.com/datasets/metavision/accurate-birds-shapessegmentation,metavision,CC BY 4.0,Recorte do dataset original,Céu cinza uniforme; 1 ave no canto superior direito,verificado
+images/input/LowResolution/Aves 3.jpg,1280,720,LowResolution,aves,Kaggle (Accurate birds shapes/segmentation),https://www.kaggle.com/datasets/metavision/accurate-birds-shapessegmentation,metavision,CC BY 4.0,Frame original com marca d'água no canto superior esquerdo,Céu cinza uniforme; bando com 23 aves em diferentes escalas,verificado
+images/input/LowResolution/Drone 1.jpg,690,1354,LowResolution,drone,Kaggle (Accurate drone shapes/segmentation),https://www.kaggle.com/datasets/metavision/accurate-drone-shapessegmentation,metavision,CC BY 4.0,Recorte vertical do dataset,Céu nublado cinza escuro; 1 drone pequeno à esquerda,verificado
+images/input/LowResolution/Drone 2.jpg,1440,2560,LowResolution,drone,Kaggle (Accurate drone shapes/segmentation),https://www.kaggle.com/datasets/metavision/accurate-drone-shapessegmentation,metavision,CC BY 4.0,Frame original com marca d'água no canto superior esquerdo,Nuvens densas com alto contraste; 1 drone pequeno próximo à borda da nuvem,verificado
+images/input/LowResolution/Drone 3.jpg,1440,2560,LowResolution,drone,Kaggle (Accurate drone shapes/segmentation),https://www.kaggle.com/datasets/metavision/accurate-drone-shapessegmentation,metavision,CC BY 4.0,Frame original com marca d'água no canto superior esquerdo,Céu azul e nuvens brancas densas; 1 drone pequeno sobre nuvem,verificado
+images/input/LowResolution/Drone 4.jpg,1440,2560,LowResolution,drone,Kaggle (Accurate drone shapes/segmentation),https://www.kaggle.com/datasets/metavision/accurate-drone-shapessegmentation,metavision,CC BY 4.0,Frame original com marca d'água no canto superior esquerdo,Céu azul com nuvens esparsas; 1 drone pequeno ao centro,verificado
+images/input/LowResolution/Drone 5.jpg,804,718,LowResolution,drone,Kaggle (Accurate drone shapes/segmentation),https://www.kaggle.com/datasets/metavision/accurate-drone-shapessegmentation,metavision,CC BY 4.0,Recorte do dataset original,Céu azul com nuvens leves; 1 drone nítido à direita,verificado
+images/input/LowResolution/Drone 6.jpg,842,719,LowResolution,drone,Kaggle (Accurate drone shapes/segmentation),https://www.kaggle.com/datasets/metavision/accurate-drone-shapessegmentation,metavision,CC BY 4.0,Recorte do dataset original,Nuvem branca grande ocupando o centro; 1 drone no canto inferior direito,verificado
+images/input/LowResolution/Drone e Ave 1.jpg,1440,2560,LowResolution,ave+drone,Kaggle (Accurate drone shapes/segmentation),https://www.kaggle.com/datasets/metavision/accurate-drone-shapessegmentation,metavision,CC BY 4.0,Frame original com marca d'água no canto superior esquerdo,Nuvem cinza grande; 1 drone pequeno abaixo da nuvem (aves distantes quase imperceptíveis),verificado
+images/input/LowResolution/Nada 1.jpg,3024,4032,LowResolution,nenhum,Pexels,https://www.pexels.com,Pexels (acervo público),Licença Pexels,Nenhuma (original),Céu azul com nuvens suaves; controle negativo sem objetos,verificado

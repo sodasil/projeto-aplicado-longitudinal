@@ -1,0 +1,59 @@
+image,class,x,y,width,height,status
+images/input/HighResolution/Aves 4.jpg,bird,1969,4214,103,117,object
+images/input/HighResolution/Aves 4.jpg,bird,769,4200,108,94,object
+images/input/HighResolution/Aves 4.jpg,bird,1064,2386,103,141,object
+images/input/HighResolution/Aves 4.jpg,bird,1959,3066,141,159,object
+images/input/HighResolution/Aves 4.jpg,bird,3539,2841,131,136,object
+images/input/HighResolution/Aves 4.jpg,bird,2456,4870,70,103,object
+images/input/HighResolution/Aves 4.jpg,bird,2264,4884,122,127,object
+images/input/HighResolution/Aves 5.jpg,bird,1349,2317,531,332,object
+images/input/HighResolution/Drone 3.jpg,drone,2639,1416,516,380,object
+images/input/HighResolution/Drone e Aves 2.jpg,drone,2613,2067,653,185,object
+images/input/HighResolution/Drone e Aves 2.jpg,bird,4919,2896,473,356,object
+images/input/LowResolution/Aves 1.jpg,bird,1971,1061,52,96,object
+images/input/LowResolution/Aves 2.jpg,bird,460,28,28,34,object
+images/input/LowResolution/Aves 3.jpg,bird,465,565,14,26,object
+images/input/LowResolution/Aves 3.jpg,bird,650,298,23,31,object
+images/input/LowResolution/Aves 3.jpg,bird,639,156,12,40,object
+images/input/LowResolution/Aves 3.jpg,bird,64,193,37,13,object
+images/input/LowResolution/Aves 3.jpg,bird,872,323,27,32,object
+images/input/LowResolution/Aves 3.jpg,bird,576,370,19,27,object
+images/input/LowResolution/Aves 3.jpg,bird,797,303,23,24,object
+images/input/LowResolution/Aves 3.jpg,bird,207,292,12,33,object
+images/input/LowResolution/Aves 3.jpg,bird,724,397,19,20,object
+images/input/LowResolution/Aves 3.jpg,bird,1037,207,23,24,object
+images/input/LowResolution/Aves 3.jpg,bird,904,502,20,13,object
+images/input/LowResolution/Aves 3.jpg,bird,1211,409,12,36,object
+images/input/LowResolution/Aves 3.jpg,bird,393,272,27,8,object
+images/input/LowResolution/Aves 3.jpg,bird,945,370,14,9,object
+images/input/LowResolution/Aves 3.jpg,bird,1254,350,15,35,object
+images/input/LowResolution/Aves 3.jpg,bird,292,491,9,16,object
+images/input/LowResolution/Aves 3.jpg,bird,139,155,22,7,object
+images/input/LowResolution/Aves 3.jpg,bird,1189,452,29,10,object
+images/input/LowResolution/Aves 3.jpg,bird,339,414,23,6,object
+images/input/LowResolution/Aves 3.jpg,bird,1003,508,30,8,object
+images/input/LowResolution/Aves 3.jpg,bird,1213,694,10,26,object
+images/input/LowResolution/Aves 3.jpg,bird,206,419,25,7,object
+images/input/LowResolution/Aves 3.jpg,bird,246,444,14,14,object
+images/input/LowResolution/Drone 1.jpg,drone,136,575,29,27,object
+images/input/LowResolution/Drone 2.jpg,drone,438,915,30,22,object
+images/input/LowResolution/Drone 3.jpg,drone,803,721,48,40,object
+images/input/LowResolution/Drone 4.jpg,drone,755,1014,51,34,object
+images/input/LowResolution/Drone 5.jpg,drone,532,292,55,36,object
+images/input/LowResolution/Drone 6.jpg,drone,755,622,51,34,object
+images/input/LowResolution/Drone e Ave 1.jpg,drone,712,1468,29,28,object
+images/input/HighResolution/Aves 4.jpg,,,,,,reviewed
+images/input/HighResolution/Aves 5.jpg,,,,,,reviewed
+images/input/HighResolution/Drone 3.jpg,,,,,,reviewed
+images/input/HighResolution/Drone e Aves 2.jpg,,,,,,reviewed
+images/input/LowResolution/Aves 1.jpg,,,,,,reviewed
+images/input/LowResolution/Aves 2.jpg,,,,,,reviewed
+images/input/LowResolution/Aves 3.jpg,,,,,,reviewed
+images/input/LowResolution/Drone 1.jpg,,,,,,reviewed
+images/input/LowResolution/Drone 2.jpg,,,,,,reviewed
+images/input/LowResolution/Drone 3.jpg,,,,,,reviewed
+images/input/LowResolution/Drone 4.jpg,,,,,,reviewed
+images/input/LowResolution/Drone 5.jpg,,,,,,reviewed
+images/input/LowResolution/Drone 6.jpg,,,,,,reviewed
+images/input/LowResolution/Drone e Ave 1.jpg,,,,,,reviewed
+images/input/LowResolution/Nada 1.jpg,,,,,,reviewed

@@ -83,10 +83,10 @@ não há evidência suficiente para afirmar que as classes são separáveis.
 
 A M2 implementa pré-processamento, limiarização global/adaptativa, abertura
 morfológica, análise de componentes conectados e extração de descritores. O
-experimento foi executado nas 15 imagens existentes. As medidas de referência
-completas para todos os objetos ainda precisam ser anotadas e revisadas. A
-resposta detalhada ao feedback, protocolo, resultados, limitações e plano M3
-está na [proposta](./docs/proposta.md).
+experimento foi executado nas 15 imagens existentes. Há anotações manuais dos
+objetos e cenas vazias em todas as imagens; a revisão independente dessas
+anotações ainda está pendente. A resposta detalhada ao feedback, protocolo,
+resultados, limitações e plano M3 está na [proposta](./docs/proposta.md).
 #
 
 **Organização do Repositório**
@@ -103,12 +103,16 @@ projeto-aplicado-longitudinal/
 ├── docs/
 │   └── proposta.md
 ├── data/
+│   ├── image_inventory.csv
+│   ├── object_annotations.csv
 │   └── pilot_annotations.csv
 ├── results/
 │   ├── segmentation_comparison.jpg
 │   ├── segmentation_comparison.csv
 │   ├── segmented_components.csv
 │   ├── segmentation_experiment.md
+│   ├── measurement_summary.md
+│   ├── object_measurements.csv
 │   └── masks/
 ├── tests/
 │   └── test_run_experiment.py
@@ -153,8 +157,9 @@ Para anotar manualmente todos os objetos e imagens sem objeto:
 
 Os resultados ficam em `results/`: comparação por imagem, descritores dos
 componentes, máscaras binárias para cada configuração, figura comparativa e
-relatório experimental. A medição manual usa caixas delimitadoras, cuja área
-inclui fundo e não equivale à área da silhueta.
+relatório experimental, além das medidas das anotações manuais em
+`object_measurements.csv` e `measurement_summary.md`. A medição manual usa
+caixas delimitadoras, cuja área inclui fundo e não equivale à área da silhueta.
 
 Na execução atual, Otsu gerou 563 componentes candidatos e fração mediana de
 primeiro plano 0,516868; o método adaptativo gerou 1891 candidatos e fração
@@ -170,9 +175,10 @@ As fontes citadas na proposta original são os datasets
 [Accurate drone shapes/segmentation](https://www.kaggle.com/datasets/metavision/accurate-drone-shapessegmentation),
 [Accurate birds shapes/segmentation](https://www.kaggle.com/datasets/metavision/accurate-birds-shapessegmentation)
 (descritos nela como CC BY 4.0) e imagens [Pexels](https://www.pexels.com/pt-br/licenca/).
-A origem individual e a licença de cada arquivo ainda não foram confirmadas.
-Consulte o [inventário de imagens](./data/image_inventory.csv) e os passos na proposta;
-não se deve presumir que todos os arquivos tenham a mesma origem ou licença.
+A origem individual e a licença de cada arquivo ainda precisam de confirmação
+independente. Consulte o [inventário de imagens](./data/image_inventory.csv) e
+os passos na proposta; não se deve presumir que todos os arquivos tenham a
+mesma origem ou licença.
 
 **Documentação, evidências e itens pendentes**
 
@@ -186,5 +192,5 @@ não se deve presumir que todos os arquivos tenham a mesma origem ou licença.
 
 
 Foi utilizado assistente de IA generativa via Copilot SDK no VS Code para apoiar
-código, testes, anotação piloto e documentação. A declaração completa e os
+código, testes, anotações manuais e documentação. A declaração completa e os
 limites dessa participação estão na proposta.
