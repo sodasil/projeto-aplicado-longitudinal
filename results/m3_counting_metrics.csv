@@ -1,0 +1,16 @@
+image,gt_bird,pred_bird,abs_err_bird,gt_drone,pred_drone,abs_err_drone,gt_total,pred_total,abs_err_total
+images/input/HighResolution/Aves 4.jpg,7,7,0,0,0,0,7,7,0
+images/input/HighResolution/Aves 5.jpg,1,0,1,0,1,1,1,1,0
+images/input/HighResolution/Drone 3.jpg,0,1,1,1,0,1,1,1,0
+images/input/HighResolution/Drone e Aves 2.jpg,1,1,0,1,1,0,2,2,0
+images/input/LowResolution/Aves 1.jpg,1,1,0,0,0,0,1,1,0
+images/input/LowResolution/Aves 2.jpg,1,1,0,0,0,0,1,1,0
+images/input/LowResolution/Aves 3.jpg,23,16,7,0,7,7,23,23,0
+images/input/LowResolution/Drone 1.jpg,0,1,1,1,0,1,1,1,0
+images/input/LowResolution/Drone 2.jpg,0,5,5,1,0,1,1,5,4
+images/input/LowResolution/Drone 3.jpg,0,2,2,1,0,1,1,2,1
+images/input/LowResolution/Drone 4.jpg,0,2,2,1,0,1,1,2,1
+images/input/LowResolution/Drone 5.jpg,0,0,0,1,1,0,1,1,0
+images/input/LowResolution/Drone 6.jpg,0,1,1,1,1,0,1,2,1
+images/input/LowResolution/Drone e Ave 1.jpg,0,1,1,1,0,1,1,1,0
+images/input/LowResolution/Nada 1.jpg,0,0,0,0,0,0,0,0,0

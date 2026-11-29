@@ -1,0 +1,40 @@
+object_id,image,true_class,localization_iou,pred_rule,pred_knn,area_px,aspect_ratio,circularity,solidity
+obj_01,images/input/HighResolution/Aves 4.jpg,bird,1.0,bird,bird,281.0,0.733,0.412,0.744
+obj_02,images/input/HighResolution/Aves 4.jpg,bird,1.0,bird,bird,204.0,1.15,0.5,0.829
+obj_03,images/input/HighResolution/Aves 4.jpg,bird,1.0,bird,bird,157.0,0.682,0.539,0.882
+obj_04,images/input/HighResolution/Aves 4.jpg,bird,0.9748,bird,bird,324.0,0.909,0.354,0.734
+obj_05,images/input/HighResolution/Aves 4.jpg,bird,0.9695,bird,bird,291.0,0.931,0.387,0.75
+obj_06,images/input/HighResolution/Aves 4.jpg,bird,0.9573,bird,bird,207.0,0.917,0.443,0.84
+obj_07,images/input/HighResolution/Aves 4.jpg,bird,0.9213,bird,bird,216.0,0.962,0.38,0.787
+obj_08,images/input/HighResolution/Aves 5.jpg,bird,0.9667,bird,drone,2243.0,1.625,0.186,0.527
+obj_09,images/input/HighResolution/Drone 3.jpg,drone,0.9903,drone,bird,1856.0,1.346,0.07,0.323
+obj_10,images/input/HighResolution/Drone e Aves 2.jpg,drone,0.9862,bird,drone,2855.0,3.474,0.27,0.73
+obj_11,images/input/HighResolution/Drone e Aves 2.jpg,bird,0.9755,drone,bird,2797.0,1.333,0.234,0.55
+obj_12,images/input/LowResolution/Aves 1.jpg,bird,0.9688,bird,bird,264.0,0.559,0.413,0.73
+obj_13,images/input/LowResolution/Aves 2.jpg,bird,0.3824,bird,bird,180.0,0.538,0.579,1.008
+obj_14,images/input/LowResolution/Aves 3.jpg,bird,1.0,bird,drone,93.0,3.143,0.512,1.069
+obj_15,images/input/LowResolution/Aves 3.jpg,bird,1.0,bird,bird,288.0,0.3,0.436,0.96
+obj_16,images/input/LowResolution/Aves 3.jpg,bird,1.0,bird,drone,222.0,2.846,0.396,0.996
+obj_17,images/input/LowResolution/Aves 3.jpg,bird,1.0,bird,bird,147.0,0.958,0.403,1.017
+obj_18,images/input/LowResolution/Aves 3.jpg,bird,1.0,bird,drone,119.0,3.375,0.423,1.013
+obj_19,images/input/LowResolution/Aves 3.jpg,bird,1.0,bird,bird,217.0,0.364,0.494,0.989
+obj_20,images/input/LowResolution/Aves 3.jpg,bird,1.0,bird,bird,232.0,0.742,0.449,1.002
+obj_21,images/input/LowResolution/Aves 3.jpg,bird,1.0,bird,bird,202.0,0.958,0.517,0.981
+obj_22,images/input/LowResolution/Aves 3.jpg,bird,1.0,bird,bird,277.0,0.844,0.441,0.947
+obj_23,images/input/LowResolution/Aves 3.jpg,bird,1.0,bird,bird,229.0,0.429,0.432,0.983
+obj_24,images/input/LowResolution/Aves 3.jpg,bird,1.0,bird,bird,202.0,0.704,0.512,1.005
+obj_25,images/input/LowResolution/Aves 3.jpg,bird,1.0,bird,bird,72.0,1.556,0.74,1.143
+obj_26,images/input/LowResolution/Aves 3.jpg,bird,1.0,bird,bird,155.0,0.95,0.599,1.04
+obj_27,images/input/LowResolution/Aves 3.jpg,bird,1.0,bird,bird,239.0,0.333,0.445,0.941
+obj_28,images/input/LowResolution/Aves 3.jpg,bird,1.0,bird,drone,95.0,3.833,0.515,1.159
+obj_29,images/input/LowResolution/Aves 3.jpg,bird,1.0,bird,drone,101.0,3.571,0.439,1.015
+obj_30,images/input/LowResolution/Aves 3.jpg,bird,1.0,bird,bird,82.0,1.0,0.635,1.139
+obj_31,images/input/LowResolution/Aves 3.jpg,bird,1.0,bird,drone,155.0,2.9,0.447,0.984
+obj_32,images/input/LowResolution/Aves 3.jpg,bird,1.0,bird,bird,80.0,0.562,0.726,1.119
+obj_33,images/input/LowResolution/Aves 3.jpg,bird,1.0,bird,bird,126.0,1.538,0.612,1.05
+obj_34,images/input/LowResolution/Aves 3.jpg,bird,1.0,bird,drone,141.0,3.75,0.417,0.996
+obj_35,images/input/LowResolution/Aves 3.jpg,bird,1.0,bird,bird,180.0,0.538,0.579,1.008
+obj_36,images/input/LowResolution/Aves 3.jpg,bird,1.0,bird,bird,145.0,0.385,0.505,0.993
+obj_37,images/input/LowResolution/Drone 5.jpg,drone,0.4646,bird,drone,373.0,2.3,0.316,0.628
+obj_38,images/input/LowResolution/Drone 6.jpg,drone,0.5075,bird,drone,330.0,2.2,0.293,0.616
+obj_39,images/input/LowResolution/Drone e Ave 1.jpg,drone,0.3448,bird,bird,35.0,1.429,0.834,1.321

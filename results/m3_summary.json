@@ -1,0 +1,130 @@
+{
+  "environment": {
+    "python": "3.10.16",
+    "opencv": "4.9.0",
+    "numpy": "1.26.3",
+    "platform": "Linux-4.19.0-gvisor-x86_64-with-glibc2.36",
+    "seed": 42
+  },
+  "dataset": {
+    "images": 15,
+    "gt_objects": 43,
+    "gt_birds": 34,
+    "gt_drones": 9
+  },
+  "detection_ablation": {
+    "m2_otsu": {
+      "candidates": 563,
+      "tp": 31,
+      "fp": 532,
+      "fn": 12,
+      "precision": 0.0551,
+      "recall": 0.7209,
+      "f1": 0.1023,
+      "mean_ms": 119.29
+    },
+    "m2_adaptive": {
+      "candidates": 1891,
+      "tp": 42,
+      "fp": 1849,
+      "fn": 1,
+      "precision": 0.0222,
+      "recall": 0.9767,
+      "f1": 0.0434,
+      "mean_ms": 123.41
+    },
+    "m3_blackhat_raw": {
+      "candidates": 89,
+      "tp": 39,
+      "fp": 50,
+      "fn": 4,
+      "precision": 0.4382,
+      "recall": 0.907,
+      "f1": 0.5909,
+      "mean_ms": 98.87
+    },
+    "m3_final": {
+      "candidates": 50,
+      "tp": 39,
+      "fp": 11,
+      "fn": 4,
+      "precision": 0.78,
+      "recall": 0.907,
+      "f1": 0.8387,
+      "mean_ms": 105.66
+    }
+  },
+  "classification_loio_cv": {
+    "rule_baseline": {
+      "total": 39,
+      "accuracy": 0.8717948717948718,
+      "macro_f1": 0.6076458752515091,
+      "confusion_matrix": {
+        "bird": {
+          "bird": 33,
+          "drone": 1
+        },
+        "drone": {
+          "bird": 4,
+          "drone": 1
+        }
+      },
+      "per_class": {
+        "bird": {
+          "tp": 33,
+          "fp": 4,
+          "fn": 1,
+          "precision": 0.8918918918918919,
+          "recall": 0.9705882352941176,
+          "f1": 0.9295774647887325
+        },
+        "drone": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 4,
+          "precision": 0.5,
+          "recall": 0.2,
+          "f1": 0.28571428571428575
+        }
+      }
+    },
+    "knn_descriptors": {
+      "total": 39,
+      "accuracy": 0.7435897435897436,
+      "macro_f1": 0.6068548387096774,
+      "confusion_matrix": {
+        "bird": {
+          "bird": 26,
+          "drone": 8
+        },
+        "drone": {
+          "bird": 2,
+          "drone": 3
+        }
+      },
+      "per_class": {
+        "bird": {
+          "tp": 26,
+          "fp": 2,
+          "fn": 8,
+          "precision": 0.9285714285714286,
+          "recall": 0.7647058823529411,
+          "f1": 0.8387096774193549
+        },
+        "drone": {
+          "tp": 3,
+          "fp": 8,
+          "fn": 2,
+          "precision": 0.2727272727272727,
+          "recall": 0.6,
+          "f1": 0.37499999999999994
+        }
+      }
+    }
+  },
+  "counting_mae": {
+    "mae_total": 0.4667,
+    "mae_bird": 1.4,
+    "mae_drone": 0.9333
+  }
+}
